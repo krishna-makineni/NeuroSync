@@ -738,8 +738,8 @@ export default function Home() {
               <span className="block text-[#00E5FF]">Through Intent</span>
             </h1>
             <p className="mt-5 max-w-xl text-base text-white/75 md:text-lg">
-              A hackathon-ready simulation of closed-loop stroke rehab: intent is detected, decoded,
-              visualized, and reinforced in one real-time digital mirror therapy flow.
+              A simulation of closed-loop stroke rehab with real-time intent detection, decoding,
+              visualization, and reinforcement.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-4">
               <button
